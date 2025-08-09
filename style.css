@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #FF1493; /* Rosa neon forte */
+  color: white; /* Melhor contraste com o fundo neon */
+}
+
+header {
+  background-color: #9C27B0; /* Roxo vibrante */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #5E0A80; /* Roxo mais escuro */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+main {
+  padding: 30px;
+  max-width: 700px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #ffffff; /* Amarelo vibrante para destaque */
+  border-bottom: 1px solid #FF007F; /* Rosa neon forte */
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #9C27B0; /* Roxo vibrante */
+  color: white;
+  border-top: 2px solid #5E0A80;
+}
+
